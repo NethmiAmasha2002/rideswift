@@ -1,4 +1,4 @@
-# 🚗 RideSwift — Ride Booking Application
+# 🚗 RideSwift - Ride Booking Application
 
 A full-stack ride booking application built with **Spring Boot** (backend) and **React** (frontend).
 
@@ -157,8 +157,8 @@ Content-Type: application/json
 
 ## 🏗️ Design Decisions
 
-1. **H2 by default** — Zero-config for demo; MySQL config is ready to uncomment
-2. **Auto-assignment** — First available driver is assigned (real-world would use geolocation)
-3. **Fare simulation** — Base fare + random distance factor for realism in demo
-4. **Transaction safety** — `@Transactional` ensures driver status and booking are saved atomically
-5. **DTOs** — Separate request/response DTOs keep the API contract clean and prevent entity exposure
+1. **H2 by default** - Zero-config for demo; MySQL config is ready to uncomment
+2. **Auto-assignment** - First available driver is assigned (real-world would use geolocation)
+3. **Fare simulation** - Base fare + random distance factor for realism in demo
+4. **Transaction safety** - `@Transactional` ensures driver status and booking are saved atomically
+5. **DTOs** - Separate request/response DTOs keep the API contract clean and prevent entity exposure
